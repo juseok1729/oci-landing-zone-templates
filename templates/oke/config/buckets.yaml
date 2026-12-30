@@ -1,0 +1,13 @@
+# ─────────────────────────────────────────────────────────────
+# Object Storage Buckets
+#  - 키가 버킷 이름이다 (namespace 내 유일해야 함).
+#  - 접근 유형은 항상 NoPublicAccess 로 생성된다.
+#  - 객체가 남아 있는 버킷은 destroy 되지 않는다.
+# ─────────────────────────────────────────────────────────────
+
+buckets: {}
+  # 옵션 예시 (쓸 때는 위의 {} 를 지운다)
+  # SAMPLE-BUCKET:
+  #   compartment: shared
+  #   storage_tier: Standard     # Standard | Archive
+  #   versioning: true           # 기본 false
